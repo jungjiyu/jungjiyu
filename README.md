@@ -95,7 +95,7 @@
 ## 💗 Experience
 
 <details>
-<summary><strong>☁️ NAVER Cloud MLOps Intern (2026.03 - 현재)</strong></summary>
+<summary><strong>☁️ NAVER Cloud MLOps Intern (2026.03 - 2026.09)</strong></summary>
 <br/>
 
 - **Workflow Automation**: Kubernetes·Argo Workflow 기반 이벤트 중심 평가·배포 오케스트레이션 구조를 설계·구현
